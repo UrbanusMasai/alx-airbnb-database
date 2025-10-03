@@ -1,2 +1,1 @@
-![ER]("ER Diagram AirBnB.png")
-
+![ER](./ERDiagramAirBnB.png)
